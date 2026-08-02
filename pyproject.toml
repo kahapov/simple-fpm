@@ -1,0 +1,21 @@
+[project]
+name = "simple-fpm"
+version = "0.1.0"
+description = "Minimal Fourier ptychographic microscopy model"
+authors = [{ name = "Jan Philipp Schneider", email = "jp-schneider@users.noreply.github.com" }]
+requires-python = ">=3.11,<3.15"
+dependencies = [
+    "numpy>=2.0,<3.0",
+    "torch==2.7.1",
+    "zernike>=0.0.32,<0.0.33",
+]
+
+[tool.poetry]
+packages = [{ include = "simple_fpm" }]
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
